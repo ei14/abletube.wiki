@@ -7,6 +7,8 @@ In today's society, accessibility options for those with severe motor impairment
 1. Set up your accessibility hardware inputs to register as 'Q' and 'W'. For further buttons and custom configuration, see the customization page.
 2. Select a preset configuration in the 'Options' menu. You can find this by clicking on the extension in Google Chrome.
 
+Optional: We recommend the usage of some sort of adblocker to prevent annoying or inappropriate ads interrupting the user's experience. Ublock Origin, for example, is highly recommended.
+
 ## Usage instructions
 1. Press the button bound to 'Q' in order to navigate the selection popup.
 2. Press the button bound to 'W' in order to use the selected group of inputs.
