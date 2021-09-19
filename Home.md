@@ -5,7 +5,7 @@ In today's society, accessibility options for those with severe motor impairment
 
 ## Steps to begin usage
 1. On the main github page, click the green code button. Download the zip file and store it somewhere you can easily access it.
-2. Extract the zip file somewhere accessible.
+2. Extract the zip file somewhere accessible. On Windows, you can do this by clicking on the zip file, then clicking the pink "Compressed Folder Tools" tab on the top of the window, then clicking "Extract All".
 3. Type "chrome://extensions/" into a chrome window or tab.
 4. Toggle on "Developer Mode" on the top right of the screen.
 5. Click the "Load Unpacked" button, navigate to where you extracted the zip file, and select the folder.
