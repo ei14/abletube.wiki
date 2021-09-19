@@ -3,7 +3,7 @@ In the options menu, there are a variety of ways to customize the intended user'
 # Presets
 The 'Presets' dropdown menu gives you access to a few presets that we have created for immediate use: 
 * Minimal, for users with significant physical and/or mental impairment.
-* * The caretaker must first navigate to a desired video. At that point, the user can either pause or play the video with 'Q' or go to the next recommended video with 'W'.
+* * The caretaker must first navigate to a desired video. At that point, the user can either pause or play the video with 'Q' or go to the next recommended video with 'W'. Unlike the other options, this preset does not involve entering different menus as it only has two functions.
 * Default, for users with significant physical impairment but are capable of comprehending the YouTube website's structure.
 * * This mode enables the user to navigate throughout a video, change the volume of a video, go to channels, navigate the home and subscriptions screen, and select which video to play next.
 * Advanced, for users with physical impairment who want as much of the YouTube experience as possible. 
