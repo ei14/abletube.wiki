@@ -10,4 +10,5 @@ The 'Presets' dropdown menu gives you access to a few presets that we have creat
 * * Includes everything in the Default preset, but adds the ability to change video settings such as speed and quality, like or dislike videos, scroll through comments, etc.
 
 # Customizing input groups
-We offer the ability for caretakers to customize which inputs appear in which selection groups, the ability to add or remove inputs and input groups, and the ability to turn on text-to-speech for intended users with visual impairment.
+We offer the ability for caretakers to customize which inputs appear in which selection groups and the ability to add or remove inputs.
+To customize inputs, click the extension in the upper right corner of the screen. Click Keybinds. Click the keybinding you would like to change or add a new keybinding.
